@@ -5,6 +5,7 @@ This module provides the EnterpriseOhioModuleComposite implementation
 for enterprise-grade workflow orchestration.
 """
 
+from enum import auto
 import logging
 from collections import defaultdict
 from contextlib import contextmanager
